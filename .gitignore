@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+sandbox/
+memory/episodic/
+memory/reflective/
+# Custom Zazu boundaries
+.zazuignore
