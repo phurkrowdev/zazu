@@ -1,10 +1,11 @@
+# Python
 __pycache__/
 *.pyc
-.env
-.vscode/
-.idea/
-sandbox/
-memory/episodic/
-memory/reflective/
-# Custom Zazu boundaries
-.zazuignore
+
+# Poetry
+.venv/
+poetry.lock
+
+# Data / cache
+memory/cache/
+sandbox/outputs/
